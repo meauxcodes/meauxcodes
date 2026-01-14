@@ -1,5 +1,7 @@
 ## Hi there 👋
-
+<p align="left">
+  <img src="https://api.boot.dev/v1/users/public/03cb1d88-8432-4615-94f6-683dd520e9ea/thumbnail" >
+</p>
 <!--
 **meauxcodes/meauxcodes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
